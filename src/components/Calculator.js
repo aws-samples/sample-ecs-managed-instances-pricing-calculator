@@ -189,8 +189,8 @@ function Calculator({ onCalculate, assumptions }) {
             type="info"
             header="About Amazon ECS Managed Instances Fee"
           >
-            The Amazon ECS Managed Instances Fee is automatically calculated as {((assumptions?.ecsManagementFeePercentage || 0.12) * 100).toFixed(0)}% of the Amazon EC2 hourly cost for each instance type. 
-            You can adjust this value per instance or change the default percentage in the Assumptions section below.
+            The Calculator is using set defaults for Amazon ECS Managed Instances Fee.
+            The value for the fee can be adjusted per instance or the set defaults can be updated in the Assumptions section.
           </Alert>
 
           {showAvailabilityWarning && (
